@@ -1,0 +1,19 @@
+Why a project course
+
+Most people learn Python the same way: a video explains a loop, they copy the loop,
+it runs, and then they open an empty file and nothing happens. The loop was never
+the hard part. The hard part is knowing what to build with it.
+
+A project course flips that order. You start with something that has a visible
+result, and the syntax shows up because you need it. You need a dictionary to
+count words, so you learn dictionaries. You need a function because the same code
+runs twice, so you write one. The result comes first, the rule second.
+
+That order also makes the work worth keeping. Every project in this course ends
+with files on your disk that you can run again tomorrow, show to a friend, or put
+in a portfolio. A folder of small working tools says more about you than a
+certificate does.
+
+The last thing worth saying: build in small steps, and run the program after every
+step. A program that worked one minute ago and does not work now has exactly one
+new reason to fail, and you can find one reason. Ten new reasons are a bad night.
