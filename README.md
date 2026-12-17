@@ -50,7 +50,7 @@ python-projects-course/
 
 **Episode 4 asks for a password.** Type something made up. Never type a real password into a program you did not write.
 
-**Episode 7 checks real websites.** Keep the interval at 10 seconds or more, and only point it at a site you own or one that invites it.
+**Episode 7 checks real websites.** The default interval is 60 seconds. Keep it there or higher, and only point it at a site you own or one that invites it.
 
 ## Each folder
 

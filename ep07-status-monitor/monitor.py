@@ -69,7 +69,7 @@ def log_result(file_path: Path, result: dict) -> None:
         f.write(line)
 
 
-def run_monitor(urls: list[str], interval: int = 10, checks: int = 3) -> None:
+def run_monitor(urls: list[str], interval: int = 60, checks: int = 3) -> None:
     for round_num in range(1, checks + 1):
         print(f"\n--- Check Round {round_num}/{checks} ---")
         for url in urls:
@@ -93,11 +93,11 @@ def main() -> None:
         print("No valid URLs entered.")
         return
 
-    raw_interval = input("Check interval in seconds (default 10): ").strip()
+    raw_interval = input("Check interval in seconds (default 60): ").strip()
     raw_checks = input("Number of rounds (default 3): ").strip()
 
     try:
-        interval = 10 if not raw_interval else int(raw_interval)
+        interval = 60 if not raw_interval else int(raw_interval)
         checks = 3 if not raw_checks else int(raw_checks)
         if interval <= 0 or checks <= 0:
             print("Error: Interval and rounds must be greater than zero.")

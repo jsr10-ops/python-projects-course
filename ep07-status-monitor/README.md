@@ -36,7 +36,7 @@ ep07-status-monitor/
 
 ## One rule about intervals
 
-The default is 10 seconds, and the video uses 2 or 3 while filming so nobody waits. Keep it at 10 or more when you point it at a real site, and only point it at a site you own or one that invites it. Checking somebody else's site every few seconds is how you get your address blocked.
+The default is 60 seconds, and the video uses 2 or 3 while filming so nobody waits. Keep it at 60 or more when you point it at a real site, and only point it at a site you own or one that invites it. Checking somebody else's site every few seconds is how you get your address blocked.
 
 ## Chapters
 
